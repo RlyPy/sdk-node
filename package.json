@@ -1,7 +1,7 @@
 {
   "name": "rollypay-sdk",
   "version": "0.1.2",
-  "description": "Official Node.js SDK for RollyPay payment system",
+  "description": "Официальный Node.js SDK для платежной системы RollyPay. Позволяет работать с кассами, платежами, статистикой и курсами валют.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -14,7 +14,8 @@
     "sdk",
     "api",
     "crypto",
-    "acquiring"
+    "acquiring",
+    "payment-gateway"
   ],
   "author": "RollyPay Team <support@rollypay.io>",
   "license": "MIT",
@@ -23,6 +24,9 @@
     "url": "https://github.com/RlyPy/sdk-node.git"
   },
   "homepage": "https://rolly.pro",
+  "bugs": {
+    "url": "https://github.com/RlyPy/sdk-node/issues"
+  },
   "dependencies": {
     "axios": "^1.6.0"
   },
